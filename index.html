@@ -1,273 +1,388 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Jules Weijers - Multimedia, Movies, Design, and Webdesign">
-    <title>jules weijers</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jules Weijers · Vidéo, web et contenus</title>
+<meta name="description" content="Jules Weijers, vidéaste et développeur web en Centre-Val de Loire. Vidéos, sites internet, identité visuelle et contenus réseaux sociaux pour les entreprises.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--surface:#fff;--ink:#14161a;--muted:#5d636d;--line:#e3dfd6;--accent:#e4572e;--accent-ink:#fff;--dark:#14161a;--c2:#6c4cf1;--c3:#12b5a6;--c4:#ffb703}
+@media (prefers-color-scheme:dark){:root{--bg:#101215;--surface:#181b20;--ink:#f1efe9;--muted:#9aa1ab;--line:#2a2e35;--dark:#08090b}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque',Inter,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:620px;font-size:1.08rem}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-decoration:none}
+.brand img{height:30px}
+nav ul{display:flex;gap:26px;list-style:none;padding:0;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--muted)}nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);transition:.2s;cursor:pointer;font:inherit;font-weight:600;color:inherit;background:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+nav .btn{padding:8px 18px;font-size:.9rem}
+@media(max-width:760px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:96px 0 72px;background:radial-gradient(900px 420px at 88% -10%,color-mix(in srgb,var(--c2) 24%,transparent),transparent 60%),radial-gradient(700px 380px at 0% 10%,color-mix(in srgb,var(--accent) 20%,transparent),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:800;margin-bottom:22px}
+.hero h1 span{display:block}
+.hero h1 .a{color:var(--accent)}.hero h1 .b{color:var(--c2)}.hero h1 .c{color:var(--c3)}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.portrait{aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--line);box-shadow:14px 14px 0 var(--c4)}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:320px}}
+.proof{display:flex;gap:36px;flex-wrap:wrap;margin-top:56px;padding-top:28px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.proof strong{display:block;color:var(--c2);font-size:1.05rem}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:40px}
+.card{--k:var(--accent);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--k);border-radius:20px;padding:28px}
+.card:nth-child(2){--k:var(--c2)}.card:nth-child(3){--k:var(--c3)}.card:nth-child(4){--k:var(--c4)}
+.card .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px;background:color-mix(in srgb,var(--k) 18%,transparent)}
+.card h3{font-size:1.3rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.97rem}
+
+/* projets */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:40px}
+.work{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.media{aspect-ratio:16/9;background:var(--dark);display:grid;place-items:center;color:#fff}
+.media iframe,.media video,.media img{width:100%;height:100%;border:0;object-fit:cover;display:block}
+.media.ph{background:linear-gradient(135deg,var(--c2),var(--c3));font-family:'Bricolage Grotesque',sans-serif;font-size:1.5rem;font-weight:800;padding:16px;text-align:center}
+.work .body{padding:22px 24px 26px}
+.tag{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--c3)}
+.work h3{font-size:1.25rem;margin:6px 0}
+.work p{color:var(--muted);font-size:.95rem}
+.work a.more{display:inline-block;margin-top:12px;font-weight:600;font-size:.93rem}
+.empty{color:var(--muted);margin-top:30px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+@media(max-width:600px){.photos{grid-template-columns:1fr}}
+
+/* live / chaîne */
+.embed-box{margin-top:32px;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--dark);max-width:860px}
+.embed-box iframe{width:100%;height:100%;border:0}
+#live,#chaine{display:none}
+
+/* projets scolaires */
+.school{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:36px 40px;border-radius:24px;background:linear-gradient(120deg,var(--c3),var(--c2));color:#fff}
+.school h2{margin:0 0 6px;font-size:clamp(1.5rem,3vw,2rem)}
+.school p{opacity:.92;max-width:520px}
+.school .btn{background:#fff;color:#14161a;border-color:#fff}
+
+/* méthode */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:40px}
+.step{--k:var(--accent);counter-increment:s;border-top:3px solid var(--k);padding-top:18px}
+.step:nth-child(2){--k:var(--c2)}.step:nth-child(3){--k:var(--c3)}
+.step::before{content:"0" counter(s);font-family:'Bricolage Grotesque',sans-serif;font-weight:800;color:var(--k)}
+.step h3{font-size:1.2rem;margin:6px 0}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* à propos */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.about p+p{margin-top:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tools span{border:1px solid var(--line);background:var(--surface);padding:6px 14px;border-radius:999px;font-size:.88rem}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#1b1840,#2b1f6b 55%,#8a2f1c);color:#f1efe9;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact .lead{color:#c2c6d0}
+@media(max-width:820px){.contact{grid-template-columns:1fr;padding:32px 24px}}
+.contact a{color:#fff}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:.93rem}
+form{display:grid;gap:12px}
+input,textarea{font:inherit;width:100%;padding:13px 16px;border-radius:12px;border:1px solid #3a3f6b;background:#14122f;color:#fff}
+input:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+footer{padding:36px 0;color:var(--muted);font-size:.88rem;text-align:center}
+footer a{margin:0 8px}
+</style>
 </head>
-
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
 
-    <nav class="glass-nav">
-        <div class="nav-content">
-            <a href="index.html" class="logo"><img src="assets/images/logo J.png" width="100px"
-                    alt="logo Jules Weijers"></a>
-            <ul class="nav-links">
-                <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
-                <li><a href="index.html#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
-                <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
-                <li><a href="portfolio-mmi.html" data-i18n="nav_mmi">Portfolio MMI</a></li>
-                <li><a href="jawprod.html" data-i18n="nav_jawprod">Jaw Productions</a></li>
-            </ul>
-            <div class="lang-switcher">
-                <button class="lang-btn" data-lang="fr">FR</button>
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="nl">NL</button>
-            </div>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
-        </div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top"><img src="assets/images/logo%20J.png" alt="" onerror="this.style.display='none'">Jules Weijers</a>
+      <ul>
+        <li><a href="#services">Ce que je fais</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#scolaire">Projets scolaires</a></li>
+        <li><a href="#apropos">À propos</a></li>
+      </ul>
+      <a class="btn primary" href="#contact">Me contacter</a>
     </nav>
+  </div>
+</header>
 
-    <main>
-        <section id="hero" class="hero-section">
-            <div class="hero-content">
-                <h2 class="subtitle" data-i18n="hero_subtitle">BUT MMI Student | Filmmaker | Entrepreneur | Musician
-                </h2>
-                <h1 class="title">
-                    <span data-i18n="hero_title_part1">Crafting</span><br>
-                    <span class="gradient-text" data-i18n="hero_title_part2">Digital Experiences</span>
-                </h1>
-                <p class="description" data-i18n="hero_desc">Specializing in movies, graphic design, and modern web
-                    solutions.</p>
-                <div class="cta-group">
-                    <a href="#portfolio" class="btn btn-primary" data-i18n="btn_work">View My Work</a>
-                    <a href="assets/cv/CV Jules Weijers english.pdf" class="btn btn-secondary" target="_blank" download
-                        data-i18n="btn_cv">Download my CV</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <!-- Replace src with an actual photo of Jules -->
-                <div class="visual-placeholder glass-card">
-                    <img src="assets/images/JulesTS.jpeg" width="100%" alt="Jules Weijers" class="profile-img">
-                </div>
-            </div>
-        </section>
+<main id="top">
 
-        <section id="about" class="about-section">
-            <h2 class="section-title" data-i18n="about_title">Who Am I?</h2>
-            <div class="about-grid">
-                <div class="about-text glass-card">
-                    <h3 data-i18n="about_studies_title">My Background</h3>
-                    <p data-i18n="about_studies_desc">I am a student in BUT Métiers du Multimédia et de l'Internet
-                        (MMI). Beyond my studies, I am a passionate filmmaker, an entrepreneur, and a musician. My
-                        diverse background allows me to approach digital creation from multiple artistic and technical
-                        angles.</p>
-                </div>
-                <div class="about-text glass-card">
-                    <h3 data-i18n="about_skills_title">My Skills</h3>
-                    <ul class="skills-list">
-                        <li><span class="skill-name" data-i18n="skill_movies">Movies & Video Editing</span> <span
-                                class="skill-bar">
-                                <div class="fill" style="width: 85%"></div>
-                            </span></li>
-                        <li><span class="skill-name" data-i18n="skill_design">Design & Brand Identity</span> <span
-                                class="skill-bar">
-                                <div class="fill" style="width: 75%"></div>
-                            </span></li>
-                        <li><span class="skill-name" data-i18n="skill_web">Web Design (UI/UX)</span> <span
-                                class="skill-bar">
-                                <div class="fill" style="width: 55%"></div>
-                            </span></li>
-                        <li><span class="skill-name" data-i18n="skill_music">Music Production</span> <span
-                                class="skill-bar">
-                                <div class="fill" style="width: 60%"></div>
-                            </span></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Blois · Centre-Val de Loire</p>
+        <h1><span class="a">Je filme.</span><span class="b">Je monte.</span><span class="c">Je code.</span></h1>
+        <p class="lead">Vidéos, sites internet et contenus pour les entreprises qui veulent une image qui tient la route. Vous parlez à une seule personne, du premier échange à la mise en ligne.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Demander un devis</a>
+          <a class="btn ghost" href="#projets">Voir mes projets</a>
+        </div>
+      </div>
+      <div class="portrait"><img src="assets/images/JulesTS.jpeg" alt="Portrait de Jules Weijers"></div>
+    </div>
+    <div class="proof">
+      <div><strong>Vidéo + web</strong>je fais les deux</div>
+      <div><strong>Freelance</strong>réponse rapide, pas d'intermédiaire</div>
+      <div><strong>Sur place ou à distance</strong>Blois, Tours, Orléans et partout ailleurs en ligne</div>
+    </div>
+  </div>
+</section>
 
-        <section id="portfolio" class="portfolio-section">
-            <h2 class="section-title" data-i18n="portfolio_title">Featured Projects</h2>
-            <div class="portfolio-filters">
-                <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
-                <button class="filter-btn" data-filter="movies" data-i18n="filter_movies">Movies</button>
-                <button class="filter-btn" data-filter="webdesign" data-i18n="filter_webdesign">Webdesign</button>
-                <button class="filter-btn" data-filter="photo" data-i18n="filter_photo">Photos</button>
-            </div>
-            <div class="portfolio-grid">
-                <!-- Movie Project -->
-                <div class="portfolio-item" data-category="movies">
-                    <div class="glass-card item-card">
-                        <div class="item-img">
-                            <video src="assets/video/court métrage 1.mov" autoplay loop muted playsinline
-                                class="portfolio-image"></video>
-                        </div>
-                        <div class="item-content">
-                            <h3 data-i18n="project_pepite_title">Short Film "Pépite"</h3>
-                            <p data-i18n="project_pepite_desc">A short film project demonstrating storytelling and
-                                cinematography.</p>
-                        </div>
-                    </div>
-                </div>
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Ce que je fais</p>
+    <h2>Quatre façons de travailler ensemble</h2>
+    <p class="lead">Commerçants, artisans, associations, petites entreprises : on adapte le projet à votre taille et à votre budget.</p>
+    <div class="cards">
+      <article class="card"><div class="ic">🎬</div><h3>Vidéo</h3><p>Présentation d'entreprise, pub, reportage d'événement, formats courts pour les réseaux. Tournage et montage.</p></article>
+      <article class="card"><div class="ic">💻</div><h3>Site internet</h3><p>Un site vitrine clair, rapide, qui s'affiche bien sur téléphone. Design, développement, mise en ligne.</p></article>
+      <article class="card"><div class="ic">📱</div><h3>Réseaux sociaux</h3><p>Des contenus réguliers pour Instagram, TikTok, YouTube ou LinkedIn, avec une ligne éditoriale simple à suivre.</p></article>
+      <article class="card"><div class="ic">🎨</div><h3>Identité visuelle</h3><p>Logo, couleurs, polices, supports. Une image cohérente entre votre site, vos vidéos et vos publications.</p></article>
+    </div>
+  </div>
+</section>
 
-                <!-- Securi-Vie Web Design Project -->
-                <div class="portfolio-item" data-category="webdesign">
-                    <div class="glass-card item-card">
-                        <div class="item-img">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop"
-                                alt="Securi-Vie UI" class="portfolio-image">
-                        </div>
-                        <div class="item-content">
-                            <h3 data-i18n="project_web_securivie_title">Securi-Vie Website</h3>
-                            <br>
-                            <a class="btn btn-primary" href="https://www.securi-vie.fr/" target="_blank"
-                                data-i18n="button_securivie" style="margin-top: 0.5rem;">Show the website</a>
-                        </div>
-                    </div>
-                </div>
+<section id="projets" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Projets</p>
+    <h2>Ce que j'ai déjà fait</h2>
+    <div class="work-grid" id="work-grid"></div>
+    <p class="empty" id="work-empty" hidden>De nouveaux projets arrivent bientôt.</p>
+    <div class="photos">
+      <img src="assets/images/mer.png" alt="Photographie de bord de mer" loading="lazy">
+      <img src="assets/images/exprimer_camera.png" alt="Photographie, jeu de perspective" loading="lazy">
+      <img src="assets/images/IMG_8677.jpeg" alt="Photographie d'une ruelle étroite à Blois" loading="lazy">
+    </div>
+  </div>
+</section>
 
-               
-                <div class="portfolio-item" data-category="photo">
-                    <div class="glass-card item-card">
-                        <div class="item-img carousel-container">
-                            <div class="carousel-track">
-                                <img src="assets/images/mer.png" alt="mer"
-                                    class="portfolio-image carousel-slide active">
-                                <img src="assets/images/exprimer_camera.png" alt="illusion de grandeur"
-                                    class="portfolio-image carousel-slide">
-                                <img src="assets/images/IMG_8677.jpeg" alt="ruelle étroite de Blois"
-                                    class="portfolio-image carousel-slide">
-                            </div>
-                            <button class="carousel-btn prev-btn">&#10094;</button>
-                            <button class="carousel-btn next-btn">&#10095;</button>
-                            <div class="carousel-dots">
-                                <span class="dot active" data-slide="0"></span>
-                                <span class="dot" data-slide="1"></span>
-                                <span class="dot" data-slide="2"></span>
-                            </div>
-                        </div>
-                        <div class="item-content">
-                            <span class="mmi-tag" data-i18n="filter_photo">Photos</span>
-                            <h3 data-i18n="project_photo_title">Photos</h3>
-                            <p data-i18n="project_photo_desc">Picture taken in the streets of Blois, Fouras and in
-                                class.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Portfolio MMI CTA card -->
-                <div class="portfolio-item" data-category="all-pages">
-                    <a href="portfolio-mmi.html" class="glass-card item-card mmi-cta-card"
-                        style="text-decoration: none; display: block;">
-                        <div class="item-content" style="padding: 2.5rem; text-align: center;">
-                            <div style="font-size: 3rem; margin-bottom: 1rem;">&#127891;</div>
-                            <h3 class="gradient-text" data-i18n="mmi_cta_title">Portfolio MMI</h3>
-                            <p style="color: var(--text-secondary); margin-top: 0.75rem;" data-i18n="mmi_cta_desc">See
-                                all my academic projects from BUT MMI &mdash; Benchmark, Strategy, Film, Dev &amp; more.
-                            </p>
-                            <span class="btn btn-primary" style="margin-top: 1.5rem; display: inline-block;"
-                                data-i18n="mmi_cta_btn">View MMI Portfolio &#8599;</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
+<section id="live" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">En direct</p>
+    <h2>Retrouvez-moi sur Twitch</h2>
+    <div class="embed-box" id="live-box"></div>
+  </div>
+</section>
 
-        <section id="contact" class="contact-section">
-            <h2 class="section-title" data-i18n="contact_title">Let's Connect</h2>
-            <div class="contact-wrapper">
-                <div class="contact-info glass-card">
-                    <h3 data-i18n="contact_info_title">Get In Touch</h3>
-                    <p data-i18n="contact_desc">I'm currently looking for a 2-year work-study (apprenticeship) starting
-                        September 2026. Whether you have a question, a project, or just want to say hi, I'll try my best
-                        to get back to you!</p>
-                    <div class="contact-links">
-                        <a href="mailto:weijers.jules@icloud.com" class="contact-link">weijers.jules@icloud.com</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://www.instagram.com/jules.weijers/" target="_blank" class="social-link"
-                            title="Instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                            </svg>
-                        </a>
-                        <a href="https://www.youtube.com/@jawprod" target="_blank" class="social-link" title="YouTube">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
-                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
-                            </svg>
-                        </a>
-                        <a href="https://github.com/julesweijers" target="_blank" class="social-link" title="GitHub">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/jules-weijers/" target="_blank" class="social-link"
-                            title="LinkedIn">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                                <rect x="2" y="9" width="4" height="12" />
-                                <circle cx="4" cy="4" r="2" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
+<section id="chaine" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Dernières vidéos</p>
+    <h2>Ma chaîne YouTube</h2>
+    <div class="embed-box" id="chaine-box"></div>
+  </div>
+</section>
 
-                <form id="contact-form" class="contact-form glass-card">
-                    <div class="form-group">
-                        <label for="name" data-i18n="form_name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email" data-i18n="form_email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject" data-i18n="form_subject">Subject</label>
-                        <input type="text" id="subject" name="subject" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message" data-i18n="form_message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" data-i18n="btn_send">Send Message</button>
-                    <div id="form-status" class="form-status"></div>
-                </form>
-            </div>
-        </section>
-    </main>
+<section id="scolaire" style="padding-top:0">
+  <div class="wrap">
+    <div class="school">
+      <div><h2>Mes projets scolaires passés</h2><p>Benchmark, stratégie, film, développement : les travaux que j'ai réalisés pendant ma formation.</p></div>
+      <a class="btn" href="portfolio-mmi.html">Voir mes projets scolaires ↗</a>
+    </div>
+  </div>
+</section>
 
-    <footer>
-        <p><span data-i18n="footer_text">Designed and built by Jules Weijers</span> &copy; <span id="year"></span></p>
-    </footer>
+<section id="methode" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Comment ça se passe</p>
+    <h2>Simple et sans surprise</h2>
+    <div class="steps">
+      <div class="step"><h3>On discute</h3><p>Vous m'expliquez votre activité et ce que vous voulez. Je vous dis honnêtement ce qui est faisable.</p></div>
+      <div class="step"><h3>Devis clair</h3><p>Un prix, un délai, ce qui est inclus. Rien de caché.</p></div>
+      <div class="step"><h3>Je réalise, vous validez</h3><p>Vous voyez l'avancée à chaque étape. Livraison en fichiers prêts à publier ou site en ligne.</p></div>
+    </div>
+  </div>
+</section>
 
-    <script src="js/translations.js?v=20260608b"></script>
-    <script src="js/main.js?v=20260608b"></script>
+<section id="apropos" style="padding-top:0">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">À propos</p>
+      <h2>Salut, moi c'est Jules</h2>
+    </div>
+    <div>
+      <p>Je vis près de Blois et je travaille en indépendant sur la vidéo, le web et les contenus. J'ai appris le multimédia, le design et le code, et c'est ce mélange qui fait que je peux gérer un projet de bout en bout.</p>
+      <p>Je préfère un projet bien fait et bien expliqué à un jargon qui n'aide personne. Si vous avez une idée, même floue, écrivez-moi.</p>
+      <div class="tools"><span>Montage vidéo</span><span>Design UI/UX</span><span>Développement web</span><span>Identité visuelle</span><span>Réseaux sociaux</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow" style="color:var(--c4)">Contact</p>
+        <h2>Un projet en tête ?</h2>
+        <p class="lead">Quelques lignes suffisent. Je réponds vite avec une première idée et un ordre de prix.</p>
+        <p style="margin-top:22px"><a href="mailto:weijers.jules@icloud.com">weijers.jules@icloud.com</a></p>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/jules-weijers/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.instagram.com/jules.weijers/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@jawprod" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://github.com/julesweijers" target="_blank" rel="noopener">GitHub</a>
+          <a href="assets/cv/CV%20Jules%20Weijers%20english.pdf">CV</a>
+        </div>
+      </div>
+      <form id="f">
+        <input name="name" placeholder="Votre nom ou entreprise" required>
+        <input name="email" type="email" placeholder="Votre email" required>
+        <input name="subject" placeholder="Type de projet (vidéo, site web…)">
+        <textarea name="message" placeholder="Votre projet en quelques lignes" required></textarea>
+        <button class="btn primary" type="submit">Envoyer</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © <span id="y"></span> Jules Weijers
+  <a href="portfolio-mmi.html">Mes projets scolaires passés</a>
+</footer>
+
+<script>
+/* =====================================================================
+   POUR AJOUTER UN PROJET : copie un bloc { ... } dans la liste PROJETS,
+   colle le lien de ta vidéo dans "lien_video", enregistre. C'est tout.
+   Liens acceptés : YouTube, Vimeo, Twitch (vidéo, clip ou chaîne).
+   Le projet le plus récent se met en premier.
+   ===================================================================== */
+var PROJETS = [
+  {
+    titre: "Court métrage « Pépite »",
+    type: "Vidéo",
+    description: "Écriture, réalisation et montage. Un court métrage pour raconter une histoire en images.",
+    lien_video: "",                                  // colle ici un lien YouTube / Vimeo / Twitch
+    fichier: "assets/video/court métrage 1.mov"      // sinon, vidéo hébergée sur ton site (retire cette ligne si tu mets un lien)
+  },
+  {
+    titre: "Site Securi-Vie",
+    type: "Site internet",
+    description: "Conception et développement du site d'une entreprise.",
+    lien_site: "https://www.securi-vie.fr/"          // bouton « Voir le site »
+  }
+  /* Exemple à copier :
+  ,{
+    titre: "Nom du projet",
+    type: "Vidéo",
+    description: "Une ou deux phrases.",
+    lien_video: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+  }
+  */
+];
+
+/* Optionnel : remplis pour afficher ta chaîne Twitch en direct */
+var TWITCH_CHAINE = "";        // ex. "jawprod" (le nom après twitch.tv/)
+
+/* Optionnel : remplis pour afficher automatiquement toutes tes vidéos YouTube.
+   ID de chaîne = commence par UC (YouTube Studio > Personnalisation > Informations de base) */
+var YOUTUBE_ID_CHAINE = "";    // ex. "UCxxxxxxxxxxxxxxxxxxxxxx"
+
+/* ------------------------- ne touche pas en dessous ------------------------- */
+function embedUrl(u){
+  try{
+    var x=new URL(u), h=x.hostname.replace(/^www\./,''), p=x.pathname.split('/').filter(Boolean), id=null;
+    if(h==='youtu.be') id=p[0];
+    else if(h.slice(-11)==='youtube.com'){
+      id=(p[0]==='shorts'||p[0]==='embed'||p[0]==='live')?p[1]:x.searchParams.get('v');
+    }
+    if(id) return 'https://www.youtube-nocookie.com/embed/'+id;
+    if(h==='vimeo.com'&&p[0]) return 'https://player.vimeo.com/video/'+p[0];
+    var par='&parent='+location.hostname;
+    if(h==='clips.twitch.tv'&&p[0]) return 'https://clips.twitch.tv/embed?clip='+p[0]+par;
+    if(h==='twitch.tv'){
+      if(p[0]==='videos'&&p[1]) return 'https://player.twitch.tv/?video='+p[1]+par+'&autoplay=false';
+      if(p[1]==='clip'&&p[2]) return 'https://clips.twitch.tv/embed?clip='+p[2]+par;
+      if(p[0]) return 'https://player.twitch.tv/?channel='+p[0]+par+'&autoplay=false';
+    }
+  }catch(e){}
+  return null;
+}
+function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
+
+(function(){
+  var grid=document.getElementById('work-grid');
+  PROJETS.forEach(function(p){
+    var card=el('article','work'), media=el('div','media');
+    var src=p.lien_video?embedUrl(p.lien_video):null;
+    if(src){
+      var f=document.createElement('iframe');
+      f.src=src;f.loading='lazy';f.title=p.titre;f.allowFullscreen=true;
+      f.allow='accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen';
+      media.appendChild(f);
+    }else if(p.fichier){
+      var v=document.createElement('video');
+      v.controls=true;v.preload='none';v.playsInline=true;v.src=encodeURI(p.fichier);
+      media.appendChild(v);
+    }else if(p.image){
+      var im=document.createElement('img');im.src=p.image;im.alt=p.titre;im.loading='lazy';media.appendChild(im);
+    }else{
+      media.className='media ph';media.textContent=p.titre;
+    }
+    var body=el('div','body');
+    if(p.type) body.appendChild(el('span','tag',p.type));
+    body.appendChild(el('h3','',p.titre));
+    if(p.description) body.appendChild(el('p','',p.description));
+    var lien=p.lien_site||(!src&&p.lien_video?p.lien_video:null);
+    if(lien){
+      var a=el('a','more',p.lien_site?'Voir le site ↗':'Voir la vidéo ↗');
+      a.href=lien;a.target='_blank';a.rel='noopener';body.appendChild(a);
+    }
+    card.appendChild(media);card.appendChild(body);grid.appendChild(card);
+  });
+  if(!PROJETS.length) document.getElementById('work-empty').hidden=false;
+
+  if(TWITCH_CHAINE){
+    var t=document.createElement('iframe');
+    t.src='https://player.twitch.tv/?channel='+encodeURIComponent(TWITCH_CHAINE)+'&parent='+location.hostname+'&autoplay=false';
+    t.allowFullscreen=true;t.title='Twitch';
+    document.getElementById('live-box').appendChild(t);
+    document.getElementById('live').style.display='block';
+  }
+  if(/^UC[\w-]{20,}$/.test(YOUTUBE_ID_CHAINE)){
+    var yt=document.createElement('iframe');
+    yt.src='https://www.youtube-nocookie.com/embed/videoseries?list=UU'+YOUTUBE_ID_CHAINE.slice(2);
+    yt.allowFullscreen=true;yt.loading='lazy';yt.title='YouTube';
+    document.getElementById('chaine-box').appendChild(yt);
+    document.getElementById('chaine').style.display='block';
+  }
+})();
+
+document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(this);
+  var s=encodeURIComponent((d.get('subject')||'Demande de contact')+' · '+d.get('name'));
+  var b=encodeURIComponent(d.get('message')+'\n\n'+d.get('name')+'\n'+d.get('email'));
+  location.href='mailto:weijers.jules@icloud.com?subject='+s+'&body='+b;
+});
+</script>
 </body>
-
 </html>
