@@ -1,45 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Compétence Entreprendre - Mes projets scolaires passés Jules Weijers">
-    <title>Entreprendre - Mes projets scolaires passés</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entreprendre · Mes projets scolaires passés</title>
+<meta name="description" content="Entreprendre : un projet réalisé pendant ma formation. Jules Weijers.">
+<link rel="icon" href="assets/images/logo%20J.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20261201">
 </head>
-
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-
-    <nav class="glass-nav">
-        <div class="nav-content">
-            <a href="index.html" class="logo"><img src="assets/images/logo J.png" width="100px"
-                    alt="logo Jules Weijers"></a>
-            <ul class="nav-links">
-                <li><a href="index.html#apropos" data-i18n="nav_about">About</a></li>
-                <li><a href="index.html#projets" data-i18n="nav_portfolio">Portfolio</a></li>
-                <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
-                <li><a href="portfolio-mmi.html" data-i18n="nav_mmi">My Past School Projects</a></li>
-            </ul>
-            <div class="lang-switcher">
-                <button class="lang-btn" data-lang="fr">FR</button>
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="nl">NL</button>
-            </div>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><img src="assets/images/logo%20J.png" alt="" onerror="this.style.display='none'">Jules Weijers</a>
+      <ul>
+        <li><a href="index.html#services" data-i18n="nav_services">Ce que je fais</a></li>
+        <li><a href="index.html#projets" data-i18n="nav_projets">Projets</a></li>
+        <li><a href="projets-scolaires.html" data-i18n="nav_scolaire">Projets scolaires</a></li>
+        <li><a href="index.html#apropos" data-i18n="nav_apropos">À propos</a></li>
+      </ul>
+      <div class="nav-r">
+        <div class="lang" role="group" aria-label="Langue">
+          <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="nl">NL</button>
         </div>
+        <a class="btn primary" href="index.html#contact" data-i18n="nav_contact">Me contacter</a>
+      </div>
     </nav>
-
-    <main>
+  </div>
+</header>
+<main>
         <section id="hero" class="hero-section">
             <div class="hero-content">
                 <h2 class="subtitle" data-i18n="mmi_filter_entreprendre">Manage</h2>
@@ -51,8 +43,7 @@
                     project management: framing requests, working within an organisation, and discovering innovation
                     ecosystems.</p>
                 <div class="cta-group">
-                    <a href="portfolio-mmi.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to Portfolio
-                        MMI</a>
+                    <a href="projets-scolaires.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to my school projects</a>
                 </div>
             </div>
             <div class="hero-visual">
@@ -76,19 +67,19 @@
                 <div class="about-text glass-card">
                     <h3 data-i18n="comp_entreprendre_budget_title">Budget Breakdown (~€65,800 total)</h3>
                     <ul class="skills-list" style="margin-top:0;">
-                        <li style="margin-bottom:1rem;"><span class="mmi-tag"
+                        <li style="margin-bottom:1rem;"><span class="tag"
                                 style="display:inline-block;margin-bottom:0.5rem;"
                                 data-i18n="comp_ent_hardware">Hardware (~€4,300)</span><br><span
                                 style="color:var(--text-secondary);font-size:0.95rem;"
                                 data-i18n="comp_ent_hardware_desc">Purchase of 4 complete workstations (computers, dual
                                 screens, peripherals).</span></li>
-                        <li style="margin-bottom:1rem;"><span class="mmi-tag"
+                        <li style="margin-bottom:1rem;"><span class="tag"
                                 style="display:inline-block;margin-bottom:0.5rem;"
                                 data-i18n="comp_ent_software">Software &amp; Infrastructure</span><br><span
                                 style="color:var(--text-secondary);font-size:0.95rem;"
                                 data-i18n="comp_ent_software_desc">Free solutions (WordPress, VSCode) + OVH hosting at
                                 €100–300/month for high-traffic site.</span></li>
-                        <li style="margin-bottom:1rem;"><span class="mmi-tag"
+                        <li style="margin-bottom:1rem;"><span class="tag"
                                 style="display:inline-block;margin-bottom:0.5rem;" data-i18n="comp_ent_labour">Labour
                                 (~€30,600)</span><br><span style="color:var(--text-secondary);font-size:0.95rem;"
                                 data-i18n="comp_ent_labour_desc">Hourly cost for 4 junior profiles over 9 months
@@ -103,11 +94,11 @@
                     <p data-i18n="comp_entreprendre_finance_desc">Financial viability is at the heart of every project.
                         Through various practical exercises, I applied key business management concepts:</p>
                     <ul class="skills-list" style="margin-top:1rem;">
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="comp_ent_cost">Cost of production calculation</span></li>
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="comp_ent_price">Psychological pricing</span></li>
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="comp_ent_break">Break-even analysis</span></li>
                     </ul>
                 </div>
@@ -129,7 +120,7 @@
             <div class="about-grid">
                 <div class="about-text glass-card">
                     <h3 data-i18n="bb_context_title">Context &amp; Objective</h3>
-                    <p data-i18n="bb_context_desc">Working in a creation trio (MMI A-B), our mission was to
+                    <p data-i18n="bb_context_desc">Working in a creation trio (group A-B), our mission was to
                         engineer the "Come-Back of the century" for BlackBerry — a historic smartphone brand whose
                         revenue has fallen 40% since 2021. The goal: build a full communication strategy dossier that
                         diagnoses the brand, rethinks its positioning, and rebrands it for the AI &amp; 5G era.</p>
@@ -147,13 +138,13 @@
                 <div class="about-text glass-card">
                     <h3 data-i18n="bb_deliverables_title">Key Deliverables</h3>
                     <ul class="skills-list" style="margin-top:1rem;">
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="bb_deliverable_diag">Diagnostic — PESTEL &amp; SWOT</span></li>
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="bb_deliverable_copy">Two-phase Copy Strategy</span></li>
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="bb_deliverable_rebrand">Rebranding — logo &amp; brand guidelines</span></li>
-                        <li style="margin-bottom:0.75rem;"><span class="mmi-tag" style="display:inline-block;"
+                        <li style="margin-bottom:0.75rem;"><span class="tag" style="display:inline-block;"
                                 data-i18n="bb_deliverable_campaign">Multichannel launch campaign</span></li>
                     </ul>
                 </div>
@@ -171,12 +162,11 @@
             </div>
         </section>
     </main>
-
-    <footer>
-        <p><span data-i18n="footer_text">Designed and built by Jules Weijers</span> &copy; <span id="year"></span></p>
-    </footer>
-    <script src="js/translations.js?v=20260608b"></script>
-    <script src="js/main.js?v=20260608b"></script>
+<footer>
+  © <span id="y"></span> Jules Weijers
+  <a href="index.html" data-i18n="retour_accueil">Accueil</a>
+</footer>
+<script src="js/translations.js?v=20261201"></script>
+<script src="js/ecole.js?v=20261201"></script>
 </body>
-
 </html>

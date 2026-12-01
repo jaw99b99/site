@@ -1,45 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Skill Develop - Mes projets scolaires passés Jules Weijers">
-    <title>Develop - Mes projets scolaires passés</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Développer · Mes projets scolaires passés</title>
+<meta name="description" content="Développer : un projet réalisé pendant ma formation. Jules Weijers.">
+<link rel="icon" href="assets/images/logo%20J.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20261201">
 </head>
-
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-
-    <nav class="glass-nav">
-        <div class="nav-content">
-            <a href="index.html" class="logo"><img src="assets/images/logo J.png" width="100px"
-                    alt="Jules Weijers Logo"></a>
-            <ul class="nav-links">
-                <li><a href="index.html#apropos" data-i18n="nav_about">About</a></li>
-                <li><a href="index.html#projets" data-i18n="nav_portfolio">Portfolio</a></li>
-                <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
-                <li><a href="portfolio-mmi.html" data-i18n="nav_mmi">My Past School Projects</a></li>
-            </ul>
-            <div class="lang-switcher">
-                <button class="lang-btn" data-lang="fr">FR</button>
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="nl">NL</button>
-            </div>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><img src="assets/images/logo%20J.png" alt="" onerror="this.style.display='none'">Jules Weijers</a>
+      <ul>
+        <li><a href="index.html#services" data-i18n="nav_services">Ce que je fais</a></li>
+        <li><a href="index.html#projets" data-i18n="nav_projets">Projets</a></li>
+        <li><a href="projets-scolaires.html" data-i18n="nav_scolaire">Projets scolaires</a></li>
+        <li><a href="index.html#apropos" data-i18n="nav_apropos">À propos</a></li>
+      </ul>
+      <div class="nav-r">
+        <div class="lang" role="group" aria-label="Langue">
+          <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="nl">NL</button>
         </div>
+        <a class="btn primary" href="index.html#contact" data-i18n="nav_contact">Me contacter</a>
+      </div>
     </nav>
-
-    <main>
+  </div>
+</header>
+<main>
         <section id="hero" class="hero-section">
             <div class="hero-content">
                 <h2 class="subtitle" data-i18n="mmi_filter_developper">Develop</h2>
@@ -51,7 +43,7 @@
                     integration, programming, and hosting — turning ideas into fully functional, hand-coded websites.
                 </p>
                 <div class="cta-group">
-                    <a href="portfolio-mmi.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to Portfolio MMI</a>
+                    <a href="projets-scolaires.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to my school projects</a>
                 </div>
             </div>
             <div class="hero-visual">
@@ -130,7 +122,7 @@
 
                 <div class="about-grid">
                     <div class="about-text glass-card">
-                        <span class="mmi-tag" data-i18n="sae_step_project">1 · Project overview</span>
+                        <span class="tag" data-i18n="sae_step_project">1 · Project overview</span>
                         <h3 style="margin-top:0.75rem;" data-i18n="sae_fleur_title">Fictional wedding florist website in Blois</h3>
                         <p data-i18n="sae_fleur_intro">As part of SAÉ 203 (Integration), I built a fictional website for a wedding florist in Blois, working in a pair with a classmate. The brief: turn a mockup into a fully functional site coded entirely in HTML, CSS and JavaScript, with no framework.</p>
                         <p style="margin-top:0.75rem;color:var(--text-secondary);font-size:0.95rem;" data-i18n="sae_fleur_pages">The site is built around two main pages: a home page (intro, showcase, newsletter, location) and a detailed product sheet (a bouquet with an add-to-cart action).</p>
@@ -143,7 +135,7 @@
 
                 <div class="about-grid" style="margin-top: 2rem;">
                     <div class="about-text glass-card">
-                        <span class="mmi-tag" data-i18n="sae_step_comp">2 · Targeted skill</span>
+                        <span class="tag" data-i18n="sae_step_comp">2 · Targeted skill</span>
                         <h3 style="margin-top:0.75rem;" data-i18n="sae_comp_title">The "Develop" competency</h3>
                         <p data-i18n="sae_comp_desc">This project directly targets the Develop competency: designing and producing a web application or site. It mobilises web integration resources (HTML/CSS), programming (JavaScript) and SAÉ 203 "Integration".</p>
                         <ul class="skills-list" style="margin-top:1rem;">
@@ -153,7 +145,7 @@
                         </ul>
                     </div>
                     <div class="about-text glass-card">
-                        <span class="mmi-tag" data-i18n="sae_step_process">3 · Work process</span>
+                        <span class="tag" data-i18n="sae_step_process">3 · Work process</span>
                         <h3 style="margin-top:0.75rem;" data-i18n="sae_process_title">From need to working site</h3>
                         <p data-i18n="sae_process_desc">We first analysed the need (a florist who wants to showcase bouquets and collect contacts), then made our technical choices: plain HTML/CSS/JS to stay close to the languages, with no external dependency.</p>
                         <ol style="margin:1rem 0 0 1.2rem;color:var(--text-secondary);font-size:0.98rem;line-height:1.9;">
@@ -168,7 +160,7 @@
 
                 <div style="margin-top: 2rem;">
                     <div class="about-text glass-card">
-                        <span class="mmi-tag" data-i18n="sae_step_proof">4 · Concrete technical evidence</span>
+                        <span class="tag" data-i18n="sae_step_proof">4 · Concrete technical evidence</span>
                         <h3 style="margin-top:0.75rem;" data-i18n="sae_proof_title">What I coded myself</h3>
                         <div class="about-grid" style="margin-top:1rem;">
                             <ul class="skills-list" style="margin-top:0;">
@@ -187,7 +179,7 @@
 
                 <div class="about-grid" style="margin-top: 2rem;">
                     <div class="about-text glass-card">
-                        <span class="mmi-tag" data-i18n="sae_step_analysis">5 · Critical analysis</span>
+                        <span class="tag" data-i18n="sae_step_analysis">5 · Critical analysis</span>
                         <h3 style="margin-top:0.75rem;color:#43e97b;" data-i18n="sae_strong_title">What works</h3>
                         <ul style="margin:0.5rem 0 0 1.2rem;color:var(--text-secondary);line-height:1.8;">
                             <li data-i18n="sae_strong_1">Both pages are functional and hand-coded.</li>
@@ -208,7 +200,7 @@
 
                 <div style="margin-top: 2rem;">
                     <div class="about-text glass-card">
-                        <span class="mmi-tag" data-i18n="sae_step_conclusion">6 · Conclusion</span>
+                        <span class="tag" data-i18n="sae_step_conclusion">6 · Conclusion</span>
                         <h3 style="margin-top:0.75rem;" data-i18n="sae_conclusion_title">Why this work proves I can develop</h3>
                         <p data-i18n="sae_conclusion_desc">Beyond the visual result, this project shows I can start from a need, make technical choices and produce a working site in HTML, CSS and JavaScript. I can also look critically at my own work: spotting what works, what is still fragile, and what I need to improve. It is this approach — build, analyse, improve — that shows I am acquiring the Develop competency.</p>
                     </div>
@@ -216,12 +208,11 @@
             </div>
         </section>
     </main>
-
-    <footer>
-        <p><span data-i18n="footer_text">Designed and built by Jules Weijers</span> &copy; <span id="year"></span></p>
-    </footer>
-    <script src="js/translations.js?v=20260608b"></script>
-    <script src="js/main.js?v=20260608b"></script>
+<footer>
+  © <span id="y"></span> Jules Weijers
+  <a href="index.html" data-i18n="retour_accueil">Accueil</a>
+</footer>
+<script src="js/translations.js?v=20261201"></script>
+<script src="js/ecole.js?v=20261201"></script>
 </body>
-
 </html>

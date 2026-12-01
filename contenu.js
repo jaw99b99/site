@@ -27,6 +27,10 @@ window.SITE = {
       en: "assets/cv/CV Jules Weijers english.pdf",
       nl: "assets/cv/CV Jules Weijers english.pdf"
     },
+    photos: [   // photos affichées sous les projets (supprime une ligne pour la retirer)
+      { src: "assets/images/mer.png", alt: { fr: "Photographie de bord de mer", en: "Photograph of the seaside", nl: "Foto van de zee" } },
+      { src: "assets/images/IMG_8677.jpeg", alt: { fr: "Photographie d'une ruelle étroite à Blois", en: "Photograph of a narrow alley in Blois", nl: "Foto van een smal steegje in Blois" } }
+    ],
     twitchChaine: "",        // ex. "jawprod" : affiche ta chaîne en direct
     youtubeIdChaine: ""      // ex. "UCxxxxxxxxxxxxxxxxxxxxxx" : affiche toutes tes vidéos
   },
@@ -93,9 +97,6 @@ window.SITE = {
       projets_eyebrow: "Projets", projets_titre: "Ce que j'ai déjà fait",
       projets_vide: "De nouveaux projets arrivent bientôt.",
       bouton_site: "Voir le site ↗", bouton_video: "Voir la vidéo ↗",
-      photo1_alt: "Photographie de bord de mer",
-      photo2_alt: "Photographie, jeu de perspective",
-      photo3_alt: "Photographie d'une ruelle étroite à Blois",
 
       live_eyebrow: "En direct", live_titre: "Retrouvez-moi sur Twitch",
       chaine_eyebrow: "Dernières vidéos", chaine_titre: "Ma chaîne YouTube",
@@ -171,9 +172,6 @@ window.SITE = {
       projets_eyebrow: "Projects", projets_titre: "What I've already done",
       projets_vide: "New projects coming soon.",
       bouton_site: "Visit the site ↗", bouton_video: "Watch the video ↗",
-      photo1_alt: "Photograph of the seaside",
-      photo2_alt: "Photograph playing with perspective",
-      photo3_alt: "Photograph of a narrow alley in Blois",
 
       live_eyebrow: "Live", live_titre: "Find me on Twitch",
       chaine_eyebrow: "Latest videos", chaine_titre: "My YouTube channel",
@@ -247,9 +245,6 @@ window.SITE = {
       projets_eyebrow: "Projecten", projets_titre: "Wat ik al gedaan heb",
       projets_vide: "Nieuwe projecten komen binnenkort.",
       bouton_site: "Bekijk de site ↗", bouton_video: "Bekijk de video ↗",
-      photo1_alt: "Foto van de zee",
-      photo2_alt: "Foto met een spel van perspectief",
-      photo3_alt: "Foto van een smal steegje in Blois",
 
       live_eyebrow: "Live", live_titre: "Vind me op Twitch",
       chaine_eyebrow: "Laatste video's", chaine_titre: "Mijn YouTube-kanaal",

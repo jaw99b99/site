@@ -1,45 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Compétence Comprendre - Mes projets scolaires passés Jules Weijers">
-    <title>Comprendre - Mes projets scolaires passés</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprendre · Mes projets scolaires passés</title>
+<meta name="description" content="Comprendre : un projet réalisé pendant ma formation. Jules Weijers.">
+<link rel="icon" href="assets/images/logo%20J.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20261201">
 </head>
-
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-
-    <nav class="glass-nav">
-        <div class="nav-content">
-            <a href="index.html" class="logo"><img src="assets/images/logo J.png" width="100px"
-                    alt="logo Jules Weijers"></a>
-            <ul class="nav-links">
-                <li><a href="index.html#apropos" data-i18n="nav_about">About</a></li>
-                <li><a href="index.html#projets" data-i18n="nav_portfolio">Portfolio</a></li>
-                <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
-                <li><a href="portfolio-mmi.html" data-i18n="nav_mmi">My Past School Projects</a></li>
-            </ul>
-            <div class="lang-switcher">
-                <button class="lang-btn" data-lang="fr">FR</button>
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="nl">NL</button>
-            </div>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><img src="assets/images/logo%20J.png" alt="" onerror="this.style.display='none'">Jules Weijers</a>
+      <ul>
+        <li><a href="index.html#services" data-i18n="nav_services">Ce que je fais</a></li>
+        <li><a href="index.html#projets" data-i18n="nav_projets">Projets</a></li>
+        <li><a href="projets-scolaires.html" data-i18n="nav_scolaire">Projets scolaires</a></li>
+        <li><a href="index.html#apropos" data-i18n="nav_apropos">À propos</a></li>
+      </ul>
+      <div class="nav-r">
+        <div class="lang" role="group" aria-label="Langue">
+          <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="nl">NL</button>
         </div>
+        <a class="btn primary" href="index.html#contact" data-i18n="nav_contact">Me contacter</a>
+      </div>
     </nav>
-
-    <main>
+  </div>
+</header>
+<main>
         <section id="hero" class="hero-section">
             <div class="hero-content">
                 <h2 class="subtitle" data-i18n="mmi_filter_comprendre">Understand</h2>
@@ -51,8 +43,7 @@
                     analysing the environment, understanding user needs, and decrypting existing communication
                     strategies.</p>
                 <div class="cta-group">
-                    <a href="portfolio-mmi.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to Portfolio
-                        MMI</a>
+                    <a href="projets-scolaires.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to my school projects</a>
                 </div>
             </div>
             <div class="hero-visual">
@@ -68,7 +59,7 @@
             <div class="about-grid">
                 <div class="about-text glass-card">
                     <h3 data-i18n="comp_comprendre_what_title">What is this competency?</h3>
-                    <p data-i18n="comp_comprendre_what_desc">In BUT MMI, the "Understand" competency is the foundation
+                    <p data-i18n="comp_comprendre_what_desc">In my degree, the "Understand" competency is the foundation
                         of every digital project. Before designing a website or a video, it is essential to analyse the
                         environment, understand user needs, and decrypt existing communication strategies. A beautiful
                         design is useless if it doesn't connect with the right audience!</p>
@@ -86,19 +77,19 @@
                 <div class="about-text glass-card">
                     <h3 data-i18n="comp_comprendre_steps_title">Key Analysis Steps</h3>
                     <ul class="skills-list" style="margin-top:0;">
-                        <li style="margin-bottom:1rem;"><span class="mmi-tag"
+                        <li style="margin-bottom:1rem;"><span class="tag"
                                 style="display:inline-block;margin-bottom:0.5rem;"
                                 data-i18n="comp_step_ergonomics">Ergonomic &amp; Visual Audit</span><br><span
                                 style="color:var(--text-secondary);font-size:0.95rem;"
                                 data-i18n="comp_step_ergonomics_desc">Comparison of the UI and UX of the two sites:
                                 navigation, clarity, visual identity.</span></li>
-                        <li style="margin-bottom:1rem;"><span class="mmi-tag"
+                        <li style="margin-bottom:1rem;"><span class="tag"
                                 style="display:inline-block;margin-bottom:0.5rem;"
                                 data-i18n="comp_step_strategy">Communication Strategy</span><br><span
                                 style="color:var(--text-secondary);font-size:0.95rem;"
                                 data-i18n="comp_step_strategy_desc">Study of the tone and content prioritisation (shops,
                                 tour dates, news).</span></li>
-                        <li style="margin-bottom:1rem;"><span class="mmi-tag"
+                        <li style="margin-bottom:1rem;"><span class="tag"
                                 style="display:inline-block;margin-bottom:0.5rem;"
                                 data-i18n="comp_step_personas">Persona Creation</span><br><span
                                 style="color:var(--text-secondary);font-size:0.95rem;"
@@ -132,17 +123,17 @@
                     <div>
                         <h3 data-i18n="comp_comprendre_project2_steps_title">Statistical Tools Used</h3>
                         <ul class="skills-list" style="margin-top:0;">
-                            <li style="margin-bottom:0.75rem;"><span class="mmi-tag"
+                            <li style="margin-bottom:0.75rem;"><span class="tag"
                                     style="display:inline-block;margin-bottom:0.5rem;"
                                     data-i18n="comp_comprendre_project2_t1">Correlation &amp; R²</span><br><span
                                     style="color:var(--text-secondary);font-size:0.95rem;"
                                     data-i18n="comp_comprendre_project2_t1_desc">A strong linear link (r ≈ 0.92, R² ≈ 0.84) between visits and average duration.</span></li>
-                            <li style="margin-bottom:0.75rem;"><span class="mmi-tag"
+                            <li style="margin-bottom:0.75rem;"><span class="tag"
                                     style="display:inline-block;margin-bottom:0.5rem;"
                                     data-i18n="comp_comprendre_project2_t2">Linear Regression</span><br><span
                                     style="color:var(--text-secondary);font-size:0.95rem;"
                                     data-i18n="comp_comprendre_project2_t2_desc">Prediction model y = 0.4643x − 1.6699 used to forecast duration.</span></li>
-                            <li style="margin-bottom:0.75rem;"><span class="mmi-tag"
+                            <li style="margin-bottom:0.75rem;"><span class="tag"
                                     style="display:inline-block;margin-bottom:0.5rem;"
                                     data-i18n="comp_comprendre_project2_t3">Moving Averages</span><br><span
                                     style="color:var(--text-secondary);font-size:0.95rem;"
@@ -159,27 +150,27 @@
                     <h3 data-i18n="comp_comprendre_ac_title">Critical Learning Outcomes</h3>
                     <ul class="skills-list" style="margin-top:1.5rem;">
                         <li style="margin-bottom:1rem; display: flex; align-items: center; gap: 1rem;">
-                            <span class="mmi-tag" style="white-space: nowrap;">AC11.01</span> 
+                            <span class="tag" style="white-space: nowrap;">AC11.01</span> 
                             <span data-i18n="ac_11_01">Present an organization, its activities, and its environment.</span>
                         </li>
                         <li style="margin-bottom:1rem; display: flex; align-items: center; gap: 1rem;">
-                            <span class="mmi-tag" style="white-space: nowrap;">AC11.02</span> 
+                            <span class="tag" style="white-space: nowrap;">AC11.02</span> 
                             <span data-i18n="ac_11_02">Evaluate an existing website, multimedia product, or interactive device.</span>
                         </li>
                         <li style="margin-bottom:1rem; display: flex; align-items: center; gap: 1rem;">
-                            <span class="mmi-tag" style="white-space: nowrap;">AC11.03</span> 
+                            <span class="tag" style="white-space: nowrap;">AC11.03</span> 
                             <span data-i18n="ac_11_03">Produce and interpret descriptive statistical analyses.</span>
                         </li>
                         <li style="margin-bottom:1rem; display: flex; align-items: center; gap: 1rem;">
-                            <span class="mmi-tag" style="white-space: nowrap;">AC11.04</span> 
+                            <span class="tag" style="white-space: nowrap;">AC11.04</span> 
                             <span data-i18n="ac_11_04">Analyze media forms and their semiotics.</span>
                         </li>
                         <li style="margin-bottom:1rem; display: flex; align-items: center; gap: 1rem;">
-                            <span class="mmi-tag" style="white-space: nowrap;">AC11.05</span> 
+                            <span class="tag" style="white-space: nowrap;">AC11.05</span> 
                             <span data-i18n="ac_11_05">Identify target audiences based on various criteria.</span>
                         </li>
                         <li style="margin-bottom:1rem; display: flex; align-items: center; gap: 1rem;">
-                            <span class="mmi-tag" style="white-space: nowrap;">AC11.06</span> 
+                            <span class="tag" style="white-space: nowrap;">AC11.06</span> 
                             <span data-i18n="ac_11_06">Conduct user interviews to build personas and user stories.</span>
                         </li>
                     </ul>
@@ -188,12 +179,11 @@
         </section>
         </section>
     </main>
-
-    <footer>
-        <p><span data-i18n="footer_text">Designed and built by Jules Weijers</span> &copy; <span id="year"></span></p>
-    </footer>
-    <script src="js/translations.js?v=20260610b"></script>
-    <script src="js/main.js?v=20260610b"></script>
+<footer>
+  © <span id="y"></span> Jules Weijers
+  <a href="index.html" data-i18n="retour_accueil">Accueil</a>
+</footer>
+<script src="js/translations.js?v=20261201"></script>
+<script src="js/ecole.js?v=20261201"></script>
 </body>
-
 </html>

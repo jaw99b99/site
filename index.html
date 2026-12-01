@@ -82,7 +82,7 @@ nav .btn{padding:8px 18px;font-size:.9rem}
 .work p{color:var(--muted);font-size:.95rem}
 .work a.more{display:inline-block;margin-top:12px;font-weight:600;font-size:.93rem}
 .empty{color:var(--muted);margin-top:30px}
-.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:24px}
 .photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
 @media(max-width:600px){.photos{grid-template-columns:1fr}}
 .embed-box{margin-top:32px;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--dark);max-width:860px}
@@ -196,11 +196,7 @@ footer a{margin:0 8px}
     <h2 data-t="projets_titre"></h2>
     <div class="work-grid" id="work-grid"></div>
     <p class="empty" id="work-empty" data-t="projets_vide" hidden></p>
-    <div class="photos">
-      <img src="assets/images/mer.png" data-alt="photo1_alt" alt="" loading="lazy">
-      <img src="assets/images/exprimer_camera.png" data-alt="photo2_alt" alt="" loading="lazy">
-      <img src="assets/images/IMG_8677.jpeg" data-alt="photo3_alt" alt="" loading="lazy">
-    </div>
+    <div class="photos" id="photos"></div>
   </div>
 </section>
 
@@ -237,7 +233,7 @@ footer a{margin:0 8px}
   <div class="wrap">
     <div class="school">
       <div><h2 data-t="scolaire_titre"></h2><p data-t="scolaire_desc"></p></div>
-      <a class="btn" href="portfolio-mmi.html" data-t="scolaire_bouton"></a>
+      <a class="btn" href="projets-scolaires.html" data-t="scolaire_bouton"></a>
     </div>
   </div>
 </section>
@@ -289,7 +285,7 @@ footer a{margin:0 8px}
 
 <footer>
   © <span id="y"></span> Jules Weijers
-  <a href="portfolio-mmi.html" data-t="pied_scolaire"></a>
+  <a href="projets-scolaires.html" data-t="pied_scolaire"></a>
 </footer>
 
 <script src="contenu.js"></script>
@@ -399,6 +395,8 @@ footer a{margin:0 8px}
 
     cards(document.getElementById('services-cards'),T.services||[],true);
     renderProjects();
+    var ph=document.getElementById('photos');clear(ph);
+    (C.photos||[]).forEach(function(p){var im=document.createElement('img');im.src=encodeURI(p.src);im.alt=tr(p.alt);im.loading='lazy';ph.appendChild(im);});
 
     var intl=T.intl_points||[];
     document.getElementById('international').hidden=!intl.length;

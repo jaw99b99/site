@@ -1,45 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Compétence Exprimer - Mes projets scolaires passés Jules Weijers">
-    <title>Exprimer - Mes projets scolaires passés</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exprimer · Mes projets scolaires passés</title>
+<meta name="description" content="Exprimer : un projet réalisé pendant ma formation. Jules Weijers.">
+<link rel="icon" href="assets/images/logo%20J.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20261201">
 </head>
-
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-
-    <nav class="glass-nav">
-        <div class="nav-content">
-            <a href="index.html" class="logo"><img src="assets/images/logo J.png" width="100px"
-                    alt="logo Jules Weijers"></a>
-            <ul class="nav-links">
-                <li><a href="index.html#apropos" data-i18n="nav_about">About</a></li>
-                <li><a href="index.html#projets" data-i18n="nav_portfolio">Portfolio</a></li>
-                <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
-                <li><a href="portfolio-mmi.html" data-i18n="nav_mmi">My Past School Projects</a></li>
-            </ul>
-            <div class="lang-switcher">
-                <button class="lang-btn" data-lang="fr">FR</button>
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="nl">NL</button>
-            </div>
-            <div class="hamburger">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
-            </div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><img src="assets/images/logo%20J.png" alt="" onerror="this.style.display='none'">Jules Weijers</a>
+      <ul>
+        <li><a href="index.html#services" data-i18n="nav_services">Ce que je fais</a></li>
+        <li><a href="index.html#projets" data-i18n="nav_projets">Projets</a></li>
+        <li><a href="projets-scolaires.html" data-i18n="nav_scolaire">Projets scolaires</a></li>
+        <li><a href="index.html#apropos" data-i18n="nav_apropos">À propos</a></li>
+      </ul>
+      <div class="nav-r">
+        <div class="lang" role="group" aria-label="Langue">
+          <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="nl">NL</button>
         </div>
+        <a class="btn primary" href="index.html#contact" data-i18n="nav_contact">Me contacter</a>
+      </div>
     </nav>
-
-    <main>
+  </div>
+</header>
+<main>
         <section id="hero" class="hero-section">
             <div class="hero-content">
                 <h2 class="subtitle" data-i18n="mmi_filter_exprimer">Express</h2>
@@ -50,15 +42,11 @@
                 <p class="description" data-i18n="comp_exprimer_intro">Mastering the languages of multimedia creation —
                     text, image, sound, and video — to convey messages with creativity and impact.</p>
                 <div class="cta-group">
-                    <a href="portfolio-mmi.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to Portfolio
-                        MMI</a>
+                    <a href="projets-scolaires.html" class="btn btn-secondary" data-i18n="comp_back_mmi">← Back to my school projects</a>
                 </div>
             </div>
             <div class="hero-visual">
-                <div class="glass-card" style="overflow:hidden;border-radius:16px;padding:0;">
-                    <img src="assets/images/exprimer_camera.png" alt="Jules en cours de production audio et vidéo"
-                        style="width:100%;height:100%;object-fit:cover;display:block;">
-                </div>
+                <div class="visual-placeholder glass-card" style="display:flex;align-items:center;justify-content:center;"><span class="gradient-text" style="font-size:4rem;">🎬</span></div>
             </div>
         </section>
 
@@ -111,7 +99,7 @@
                         <em>note d'intention</em> for a YouTube-style video project to structure my narration and
                         justify my creative choices before filming.</p>
                     <div class="glass-card" style="margin-top:1.5rem;padding:1.25rem;font-size:0.88rem;line-height:1.7;border-radius:12px;">
-                        <p style="font-weight:700;margin-bottom:0.5rem;color:var(--primary);">NOTE D'INTENTION – MMI1 A</p>
+                        <p style="font-weight:700;margin-bottom:0.5rem;color:var(--primary);">NOTE D'INTENTION</p>
                         <ul style="list-style:disc;padding-left:1.2rem;color:var(--text-secondary);">
                             <li>La vidéo sera en mode podcast parlant de la création de ma boîte de production.</li>
                             <li>Face cam avec des images de présentation. Je parlerai des difficultés rencontrées mais également de tout ce que j'ai pu accomplir depuis.</li>
@@ -164,12 +152,11 @@
             </div>
         </section>
     </main>
-
-    <footer>
-        <p><span data-i18n="footer_text">Designed and built by Jules Weijers</span> &copy; <span id="year"></span></p>
-    </footer>
-    <script src="js/translations.js?v=20260608b"></script>
-    <script src="js/main.js?v=20260608b"></script>
+<footer>
+  © <span id="y"></span> Jules Weijers
+  <a href="index.html" data-i18n="retour_accueil">Accueil</a>
+</footer>
+<script src="js/translations.js?v=20261201"></script>
+<script src="js/ecole.js?v=20261201"></script>
 </body>
-
 </html>
