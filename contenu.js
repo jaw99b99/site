@@ -81,7 +81,7 @@ window.SITE = {
       preuves: [
         ["Vidéo + web", "je fais les deux"],
         ["Freelance", "réponse rapide, pas d'intermédiaire"],
-        ["Sur place ou à distance", "Blois, Tours, Orléans et partout ailleurs en ligne"]
+        ["Sur place ou à distance", "Blois, Orléans et partout ailleurs en ligne"]
       ],
 
       services_eyebrow: "Ce que je fais",
@@ -156,7 +156,7 @@ window.SITE = {
       preuves: [
         ["Video + web", "I do both"],
         ["Freelance", "quick replies, no middleman"],
-        ["On site or remote", "Blois, Tours, Orléans and anywhere else online"]
+        ["On site or remote", "Blois, Orléans and anywhere else online"]
       ],
 
       services_eyebrow: "What I do",
@@ -229,7 +229,7 @@ window.SITE = {
       preuves: [
         ["Video + web", "ik doe beide"],
         ["Freelance", "snel antwoord, geen tussenpersoon"],
-        ["Ter plaatse of op afstand", "Blois, Tours, Orléans en overal online"]
+        ["Ter plaatse of op afstand", "Blois, Orléans en overal online"]
       ],
 
       services_eyebrow: "Wat ik doe",
